@@ -1,0 +1,6 @@
+{
+  "name": "ScholarPath — College Scholarship Platform",
+  "description": "Discover verified college scholarships, compare universities, track financial aid applications, and manage institutional awards in one modern education platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
